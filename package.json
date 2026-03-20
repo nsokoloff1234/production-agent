@@ -1,0 +1,17 @@
+{
+  "name": "production-agent",
+  "version": "1.0.0",
+  "description": "Nick's film production assistant — Slack bot powered by Claude",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js"
+  },
+  "dependencies": {
+    "@slack/bolt": "^3.17.0",
+    "@anthropic-ai/sdk": "^0.24.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.0"
+  }
+}
